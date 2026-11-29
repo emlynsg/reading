@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "roundup_urls": [],
  "items": [
   {
@@ -113,6 +113,20 @@
    "location_mode": "remote/online (Canberra, Australia)",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20"
+  },
+  {
+   "key": "https://m3fellowship.com/",
+   "name": "M3 Fellowship (AI Security Bootcamp)",
+   "what": "Three-month self-directed AI security project with peer support, funding and a demo day.",
+   "kind": "fellowship",
+   "url": "https://m3fellowship.com/",
+   "deadline": "2026-12-20",
+   "deadline_iso": "2026-12-20",
+   "dates": "Three months; start date ?",
+   "commitment": "PT, about 10 hrs/week",
+   "location_mode": "hybrid: one week in-person in London, UK; otherwise remote",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
   },
   {
    "key": "https://foresight.org/engage/fellowship/",

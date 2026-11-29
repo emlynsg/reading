@@ -1,0 +1,77 @@
+{
+ "schema_version": 2,
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T05:40:36.266223+00:00",
+ "disclaimer": "Compiled automatically by an AI and not human-reviewed - descriptions may contain errors or hallucinations. Always check the linked source before relying on anything here.",
+ "entries": [
+  {
+   "tag": "Policy",
+   "title": "OpenAI Somewhat Embeds Good Evaluators",
+   "summary": "OpenAI signed four independent assessors on November 16 for embedded evaluations. Zvi says this falls short of Altman's employee-level access pledge. OpenAI says it meets White House Accord commitments.",
+   "analysis": "Useful test case for third-party verification access.",
+   "date": "2026-11-28",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators"
+    },
+    {
+     "title": "Zvi's blog",
+     "url": "https://thezvi.wordpress.com/2026/11/28/openai-somewhat-embeds-good-evaluators/"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "R&D compute explains much of Anthropic's acceleration",
+   "summary": "METR attributes 80% of Anthropic's R&D acceleration to AI. The post says Anthropic would scale R&D compute with uplift. That cuts the AI share below 50%.",
+   "analysis": "Compute-governance angle; the argument rests on one incentive assumption.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "From modal agents to simultaneous proof search: a first attempt",
+   "summary": "The author finds MIRI's modal-agent tournament results disappointing. They propose proof-based agents that search for proofs simultaneously, as an alternative to modal agents, for open-source game theory.",
+   "analysis": "Early-stage; relevant to cooperative AI theory.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/mLsxPqcqreDqwNDg9/from-modal-agents-to-simultaneous-proof-search-a-first"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "How should we split focus between aligning AI vs. slowing it down?",
+   "summary": "Seth Herd and cousin_it debate alignment work versus slowing AI. After private revision, both say they convinced each other on many points and their positions converged.",
+   "analysis": "Live strategy debate; bears on treaty-based slowing.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong debate",
+     "url": "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it"
+    }
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "name": "M3 Fellowship (AI Security Bootcamp)",
+   "what": "Three-month self-directed AI security project with peer support, funding and a demo day.",
+   "kind": "fellowship",
+   "url": "https://m3fellowship.com/",
+   "deadline": "2026-12-20",
+   "deadline_iso": "2026-12-20",
+   "dates": "Three months; start date ?",
+   "commitment": "PT, about 10 hrs/week",
+   "location_mode": "hybrid: one week in-person in London, UK; otherwise remote"
+  }
+ ]
+}
