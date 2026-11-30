@@ -1,0 +1,35 @@
+{
+ "schema_version": 2,
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T05:40:10.720556+00:00",
+ "disclaimer": "Compiled automatically by an AI and not human-reviewed - descriptions may contain errors or hallucinations. Always check the linked source before relying on anything here.",
+ "entries": [
+  {
+   "tag": "Technical",
+   "title": "Comments on Anthropic's Strategy",
+   "summary": "The author says Anthropic's revealed strategy is to race to the most capable AI it can control, pause to spend its lead on alignment, then finish the intelligence explosion and gamble on a pivotal act. The post argues this is deeply flawed and lists recommendations for the organisation and its staff.",
+   "analysis": "Live debate on lab strategy; a single author's reading of revealed behaviour.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "Preventing warning shots isn't what's wrong with prosaic alignment",
+   "summary": "The post takes on the argument that prosaic alignment (monitoring, stopping, and training models out of bad actions in evals) is harmful because it prevents early demonstrations of egregious misbehaviour. The author argues this is not the real flaw. They say prosaic methods improve control of pre-superintelligent systems but probably do not align superintelligence.",
+   "analysis": "Useful for the control and monitoring debate.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic"
+    }
+   ]
+  }
+ ],
+ "opportunities": []
+}
