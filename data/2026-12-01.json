@@ -1,0 +1,100 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T08:02:44.667486+00:00",
+ "disclaimer": "Compiled automatically by an AI and not human-reviewed - descriptions may contain errors or hallucinations. Always check the linked source before relying on anything here.",
+ "entries": [
+  {
+   "tag": "Deep",
+   "title": "EU AI Act Newsletter #115: Global Rules After the Midterms",
+   "summary": "The Commission questions OpenAI and Anthropic on safety incidents. Civil society urges EU leaders to back full enforcement. Brussels eyes a global AI deal after the US midterms.",
+   "analysis": "Signals EU appetite for international AI rules.",
+   "date": "",
+   "links": [
+    {
+     "title": "EU AI Act Newsletter",
+     "url": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global"
+    }
+   ]
+  },
+  {
+   "tag": "Deep",
+   "title": "ReA-Bench: Benchmarking Responsible Agent Auditing",
+   "summary": "Analysis of production and red-team agent trajectories shows some risks stay missed across auditing configurations. Overall recall hides which risks slip through and the false-positive cost. The paper builds a benchmark that groups results by risk type.",
+   "analysis": "Relevant to verifying agent behaviour from execution logs.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2611.16493"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "summary": "Procrustes-mapped probes keep 95-99% of native above-chance AUROC on input-property tasks across six models and 30 directed pairs. Transfer degrades on behavioural sycophancy and on indirect injection.",
+   "analysis": "Shows cheap monitor probes transfer only for input properties.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2611.41870"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "Confidence scores often separate but do not reliably block prompt-injection hijacks of text classifiers",
+   "summary": "Low confidence flags hijacks well on news (AUROC 0.92-0.93). At a 5% false-alarm rate it misses 36-73% of hijacks on the LLMs. One added sentence claiming certainty raises misses to 95-100%.",
+   "analysis": "A cheap monitor that an attacker beats with one sentence.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2611.02522"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "At fixed perplexity, open weight models improve 52% (95% CI: 35%-75%) as fast as the open weight frontier",
+   "summary": "At fixed base-model perplexity, Epoch Capabilities Index rises 52% as fast as the open-weight reasoning frontier trend. Results hold on code, webtext and mixed pretraining data.",
+   "analysis": "Tests OpenAI's perplexity-cap idea for pacing AI development.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/M72yCCqN7B5zN7Bb3/at-fixed-perplexity-open-weight-models-improve-52-95-ci-35"
+    }
+   ]
+  },
+  {
+   "tag": "Policy",
+   "title": "Despite the risks, this is the best chance to jump we'll ever have",
+   "summary": "The author argues against pausing AI now. They claim never building superintelligence is worse than a moderate extinction risk. They say Moore's law and investment scale-up drive progress.",
+   "analysis": "Counter-pause argument in the live pause debate.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/PibEpd7op7trG6Tn4/despite-the-risks-this-is-the-best-chance-to-jump-we-ll-ever"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "How Retrieved Past Cases Influence LLM Approval Decisions: Recorded Outcomes and Case Facts",
+   "summary": "Showing near-copy past cases with changed labels from DENY to APPROVE raises DeepSeek's approval rate by 39.1 percentage points. The paper proposes an audit that separates label effects from case-fact effects.",
+   "analysis": "Concrete evidence that models copy recorded decisions.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2611.00672"
+    }
+   ]
+  }
+ ],
+ "opportunities": []
+}

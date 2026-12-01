@@ -1,35 +1,7 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "roundup_urls": [],
  "items": [
-  {
-   "key": "https://www.averi.org/careers?ashby_jid=b0556dec-dfe9-459e-b25b-0e3bc45061ab",
-   "name": "Audit Manager (AI Verification and Evaluation Research Institute)",
-   "what": "Lead third-party audits of frontier AI systems: scoping, fieldwork, evidence review, reporting.",
-   "kind": "job",
-   "url": "https://www.averi.org/careers?ashby_jid=b0556dec-dfe9-459e-b25b-0e3bc45061ab",
-   "deadline": "2026-11-30",
-   "deadline_iso": "2026-11-30",
-   "dates": "?",
-   "commitment": "FT",
-   "location_mode": "remote (Canada/USA)",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-11"
-  },
-  {
-   "key": "https://docs.google.com/forms/d/e/1FAIpQLSfDLVAVjlth9dLbpfRSJLbn7bHTFV1C5jEwip8_nd17hLAlIA/viewform",
-   "name": "Course: AI Safety in China (Hong Kong AI Safety Hub)",
-   "what": "Virtual weekend on China's AI industry, policy actors and how AI regulation is made, with facilitated small-group discussion.",
-   "kind": "other",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDLVAVjlth9dLbpfRSJLbn7bHTFV1C5jEwip8_nd17hLAlIA/viewform",
-   "deadline": "2026-11-30",
-   "deadline_iso": "2026-11-30",
-   "dates": "December 2026 (one weekend)",
-   "commitment": "PT (one weekend; pre-reading extra)",
-   "location_mode": "remote/online",
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-19"
-  },
   {
    "key": "https://aigi.ox.ac.uk/technical-ai-governance-programme/",
    "name": "Technical AI Governance (TAIG) DPhil Studentships, Oxford AIGI",
