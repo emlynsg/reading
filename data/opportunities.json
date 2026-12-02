@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "roundup_urls": [],
  "items": [
   {
@@ -127,6 +127,20 @@
    "location_mode": "remote/online or in-person (London UK, Tel Aviv, San Francisco)",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28"
+  },
+  {
+   "key": "https://bluedot.org/grants/rapid",
+   "name": "BlueDot Rapid Grants",
+   "what": "Fast small grants (median $1,500) for concrete AI safety projects. Decisions typically within five days.",
+   "kind": "other",
+   "url": "https://bluedot.org/grants/rapid",
+   "deadline": "Rolling (open programme)",
+   "deadline_iso": "",
+   "dates": "Rolling; ~5 days from application to decision",
+   "commitment": "? (funding, not employment; hours not stated)",
+   "location_mode": "remote/online",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
   }
  ]
 }
