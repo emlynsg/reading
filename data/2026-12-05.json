@@ -1,0 +1,113 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T05:39:58.969851+00:00",
+ "disclaimer": "Compiled automatically by an AI and not human-reviewed - descriptions may contain errors or hallucinations. Always check the linked source before relying on anything here.",
+ "entries": [
+  {
+   "tag": "Policy",
+   "title": "Being Against Handoverism",
+   "summary": "Zvi argues lab plans amount to handing control to AIs and hoping it goes well. He finds every alternative worse or unstable. His only non-handover plan is not building superintelligence.",
+   "analysis": "Live treaty-versus-labs debate; sharpens the case for verification.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "Zvi on LessWrong",
+     "url": "https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism"
+    }
+   ]
+  },
+  {
+   "tag": "Policy",
+   "title": "Moral Grandstanding As Pillar of Ethical Society",
+   "summary": "Ben Pace answers Scott Alexander's stance of backing the more alignment-focused lab absent a treaty. He defends public pressure on labs against Scott's objection.",
+   "analysis": "Perspective on the ongoing treaty-versus-lab-support argument.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/XF2BmgQDzjsrpWZrH/moral-grandstanding-as-pillar-of-ethical-society"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "TMin: Post-Training Terminal Agents to Study Reward Hacking",
+   "summary": "TMin is an RL recipe that trains terminal agents on a small, adaptive pool of tasks. It runs on four workstation GPUs, not the 64 datacenter H100s that TMax needs. The goal is studying reward hacking.",
+   "analysis": "Makes reward-hacking research affordable for academics.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.04874"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "What Is a Feature?",
+   "summary": "The authors argue that mechanistic interpretability lacks a shared definition of \"feature\". They survey the overlapping meanings of the term.",
+   "analysis": "Conceptual groundwork for interpretability, my second interest.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "My AGI safety research: 2026 review, '27 plans",
+   "summary": "Steven Byrnes reviews his year and plans 2027. His threat model is unchanged since 2019, built on the \"Foom & Doom\" argument.",
+   "analysis": "Useful view of one researcher's theory-driven agenda.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "Romanized Hindi Reveals a Model-Dependent Safety Asymmetry",
+   "summary": "On 504 meaning-matched prompt pairs, Qwen3-30B withholds help on 65.9% of English requests but only 22.8% of Romanized Hindi requests. That is a 43.1-point gap, and it varies by model.",
+   "analysis": "Solid evals result; gap size depends on model.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.05046"
+    }
+   ]
+  },
+  {
+   "tag": "Deep",
+   "title": "TensorLean: Formal Verification of Production GPU Kernels",
+   "summary": "TensorLean claims to be the first framework to formally verify production GPU kernels. It checks compiled PTX against shared tensor-level specifications, using a symbolic happens-before graph.",
+   "analysis": "Possible building block for compute verification.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.05654"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "TraceWitness: Evaluating Chain-of-Thought Reconstructions",
+   "summary": "CoT reconstruction methods score close on plain QA. On multi-turn tool-using agent tasks the gaps widen sharply. TraceWitness grades reconstructions against the actual execution.",
+   "analysis": "Relevant to CoT monitoring; early-stage benchmark.",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.05074"
+    }
+   ]
+  }
+ ],
+ "opportunities": []
+}
