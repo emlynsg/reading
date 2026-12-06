@@ -1,0 +1,61 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T05:39:49.797068+00:00",
+ "disclaimer": "Compiled automatically by an AI and not human-reviewed - descriptions may contain errors or hallucinations. Always check the linked source before relying on anything here.",
+ "entries": [
+  {
+   "tag": "Technical",
+   "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+   "summary": "The post collects evidence that base-model perplexity correlates strongly with finetuned models' no-chain-of-thought capability. It argues perplexity gains raise no-CoT ability, which weakens CoT monitoring. It asks all frontier labs to publish this relationship, as OpenAI has.",
+   "analysis": "Concrete, testable ask for CoT-monitoring and control work.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "Current AIs beat you on benchmarks",
+   "summary": "Roger argues benchmark scores do not show whether AIs could take over. Trillions of fast copies of a human-level agent could be dangerous. He doubts pacing proposals that rely on rarely updated benchmarks.",
+   "analysis": "Direct critique of benchmark-based triggers in verification and pacing proposals.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "AI Makes Breakthroughs in Cryptography",
+   "summary": "Zvi reports that non-public advances at OpenAI and Anthropic triggered an NSA advisory. A joint statement from top firms and labs urges migration to post-quantum cryptography. Some people call the coverage overblown.",
+   "analysis": "Live capability-to-policy example involving labs and the NSA.",
+   "date": "",
+   "links": [
+    {
+     "title": "Zvi on LessWrong",
+     "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "Alignment might be hard for us and easy for them",
+   "summary": "The post disputes the argument that hard alignment will make AIs refuse to build successors. It says alignment can be hard and machines may still build successors.",
+   "analysis": "Short conceptual argument; moderate value.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them"
+    }
+   ]
+  }
+ ],
+ "opportunities": []
+}
