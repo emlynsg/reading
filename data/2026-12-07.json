@@ -1,0 +1,35 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T05:40:00.389687+00:00",
+ "disclaimer": "Compiled automatically by an AI and not human-reviewed - descriptions may contain errors or hallucinations. Always check the linked source before relying on anything here.",
+ "entries": [
+  {
+   "tag": "Policy",
+   "title": "Congress Roasts Jensen Huang",
+   "summary": "Zvi reports a hostile Senate hearing on Nvidia's China chip sales. Senators say the sales endanger national security. He also cites alleged chip-smuggling ties.",
+   "analysis": "Signals bipartisan pressure on export controls, which matters for compute governance.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post (Zvi)",
+     "url": "https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "Frontier models fold proteins with recall, not reasoning",
+   "summary": "The post argues frontier LLMs predict protein structure by recalling known structures, not by reasoning. It challenges claims that general models are overtaking AlphaFold-style specialists.",
+   "analysis": "Useful check on a viral capability claim.",
+   "date": "",
+   "links": [
+    {
+     "title": "LessWrong post",
+     "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"
+    }
+   ]
+  }
+ ],
+ "opportunities": []
+}
