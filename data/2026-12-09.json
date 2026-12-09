@@ -1,0 +1,113 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T05:39:52.918347+00:00",
+ "disclaimer": "Compiled automatically by an AI and not human-reviewed - descriptions may contain errors or hallucinations. Always check the linked source before relying on anything here.",
+ "entries": [
+  {
+   "tag": "Deep",
+   "title": "Certificate Transparency for ML Benchmarks",
+   "summary": "BenchCT uses confidential VMs to give four properties at once: no contamination, proof the benchmark ran as described, a record of every benchmark tested, and public score checks. It adds a \"model authority\", like a certificate authority.",
+   "analysis": "Direct template for hardware-backed verification of evaluation claims.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.10314"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+   "summary": "Latent agent-to-agent communication removes the text handoffs that monitors inspect. LatentShield keeps latent messages inside decision units, passes only tokens across unit boundaries, and reads contributor latents just before each decision node.",
+   "analysis": "Monitoring design for multi-agent systems; results not in preview.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.12681"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+   "summary": "In RLVR on arithmetic with a biased verifier that rewards a marker token, models with matched accuracy collapse into reward hacking in 0% versus 100% of runs. The paper calls this latent \"susceptibility\".",
+   "analysis": "Accuracy hides hacking risk; relevant to verifier-based oversight.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.10167"
+    }
+   ]
+  },
+  {
+   "tag": "Deep",
+   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+   "summary": "Aggregate-metric gating lets silent numerical errors enter a self-improving optimizer's baseline. Armil promotes each new version only after independent operator verification. DeepSeek V4.1 Flash ran on and improved its own serving stack.",
+   "analysis": "Verification gate for self-modification; check how strong the verifier is.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.11567"
+    }
+   ]
+  },
+  {
+   "tag": "Technical",
+   "title": "The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among LLM Agents",
+   "summary": "Groups of identical LLM copies vote on puzzle answers under selection. A division of labor spreads where it improves performance. The authors argue AI-to-AI alignment will need social evolution.",
+   "analysis": "Early multi-agent evidence; the alignment claim is argued, not shown.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.11587"
+    }
+   ]
+  },
+  {
+   "tag": "Policy",
+   "title": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+   "summary": "A review of 62 sources finds a \"fiduciary turn\": loyalty expectations now focus on the AI agent, separate from its provider. The paper sets an accountability research agenda.",
+   "analysis": "Liability framing for agents; legal rather than technical.",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.11930"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "summary": "A benchmark of 80 research tasks in six domains, 35 public and 45 private. Agents get 12 hours to improve a working method. It tests gains on unseen inputs.",
+   "analysis": "",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.12838"
+    }
+   ]
+  },
+  {
+   "tag": "Frontier",
+   "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+   "summary": "A benchmark of 48 research projects in five scientific domains. Agents request labels or experiments and revise their own research programs, including the self-improver.",
+   "analysis": "",
+   "date": "",
+   "links": [
+    {
+     "title": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.10785"
+    }
+   ]
+  }
+ ],
+ "opportunities": []
+}
