@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-17",
  "roundup_urls": [],
  "items": [
-  {
-   "key": "https://ai-evaluation.org/",
-   "name": "AI Evaluation Programme: 2027",
-   "what": "Course on adversarial evals and red teaming, mechanistic interpretability, misuse and extreme risk, with a team capstone.",
-   "kind": "other",
-   "url": "https://ai-evaluation.org/",
-   "deadline": "11 Dec 2026",
-   "deadline_iso": "2026-12-11",
-   "dates": "5 months from 1 Feb 2027",
-   "commitment": "PT (hours/week ?)",
-   "location_mode": "remote/online",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-13"
-  },
-  {
-   "key": "https://cesia.org/en/careers/technical-ai-governance-researcher/",
-   "name": "Researcher, Technical AI Governance (CeSIA)",
-   "what": "Measure what AI developers and governments do about AI risk using public data; own indicators for the EU AI Act compliance tracker.",
-   "kind": "job",
-   "url": "https://cesia.org/en/careers/technical-ai-governance-researcher/",
-   "deadline": "2026-12-15",
-   "deadline_iso": "2026-12-15",
-   "dates": "?",
-   "commitment": "FT",
-   "location_mode": "remote/online (Europe; EU work authorisation unstated)",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18"
-  },
   {
    "key": "https://www.globalshieldpolicy.org/wp-content/uploads/2026/11/Job-Description-%E2%80%93-Australia-Deputy-Director-_-Senior-Associate.pdf",
    "name": "Deputy Director / Senior Associate, Australia (Global Shield)",
@@ -59,6 +31,34 @@
    "last_seen": "2026-11-29"
   },
   {
+   "key": "https://www.cooperativeai.com/phd-fellowship/2027",
+   "name": "Cooperative AI PhD Fellowship 2027",
+   "what": "Fellowship for current or future PhD students in cooperative AI: $7,000/yr conference and compute budget, $600/yr wellbeing budget, network access.",
+   "kind": "fellowship",
+   "url": "https://www.cooperativeai.com/phd-fellowship/2027",
+   "deadline": "20 December 2026, 23:59 AoE",
+   "deadline_iso": "2026-12-20",
+   "dates": "2027 fellowship year",
+   "commitment": "PT (funding alongside PhD; hours ?)",
+   "location_mode": "remote/online (open to any region)",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "key": "https://www.effectivealtruism.org/courses/bootcamp",
+   "name": "CEA Career Bootcamp (AI safety)",
+   "what": "Free four-day programme to map skills to AI safety roles, get advisor feedback and plan next steps.",
+   "kind": "other",
+   "url": "https://www.effectivealtruism.org/courses/bootcamp",
+   "deadline": "Monday 11 January 2027",
+   "deadline_iso": "2027-01-11",
+   "dates": "Jan 19-22, Jan 23-24 and 30-31, Feb 8-11, or Feb 13-14 and 20-21 (2027 cohorts)",
+   "commitment": "PT (5-8 hrs/day over 4 days)",
+   "location_mode": "remote/online",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "key": "https://foresight.org/engage/fellowship/",
    "name": "Foresight Fellowship: 2028",
    "what": "One-year programme for early-career scientists advancing AI safety; networking and expert exchange.",
@@ -71,34 +71,6 @@
    "location_mode": "?",
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-03"
-  },
-  {
-   "key": "https://www.heronsec.ai/researchfellowship",
-   "name": "AI Security Research Fellowship (Heron AI Security)",
-   "what": "Three-month fellowship on agent sandboxing, hardware security, model security and containment, guided by frontier AI researchers. Produces research or prototypes.",
-   "kind": "fellowship",
-   "url": "https://www.heronsec.ai/researchfellowship",
-   "deadline": "?",
-   "deadline_iso": "",
-   "dates": "3 months; start ?",
-   "commitment": "PT, 8-30 hrs/week",
-   "location_mode": "remote/online or in-person (London UK, Tel Aviv, San Francisco)",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28"
-  },
-  {
-   "key": "https://bluedot.org/grants/rapid",
-   "name": "BlueDot Rapid Grants",
-   "what": "Fast small grants (median $1,500) for concrete AI safety projects. Decisions typically within five days.",
-   "kind": "other",
-   "url": "https://bluedot.org/grants/rapid",
-   "deadline": "Rolling (open programme)",
-   "deadline_iso": "",
-   "dates": "Rolling; ~5 days from application to decision",
-   "commitment": "? (funding, not employment; hours not stated)",
-   "location_mode": "remote/online",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
   }
  ]
 }
