@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "roundup_urls": [],
  "items": [
   {
@@ -33,16 +33,16 @@
   {
    "key": "https://www.cooperativeai.com/phd-fellowship/2027",
    "name": "Cooperative AI PhD Fellowship 2027",
-   "what": "Fellowship for current or future PhD students in cooperative AI: $7,000/yr conference and compute budget, $600/yr wellbeing budget, network access.",
+   "what": "Funding for current and future PhD students in cooperative AI: $7,000/yr conference and compute budget, $600/yr wellbeing budget, and network access.",
    "kind": "fellowship",
    "url": "https://www.cooperativeai.com/phd-fellowship/2027",
    "deadline": "20 December 2026, 23:59 AoE",
    "deadline_iso": "2026-12-20",
    "dates": "2027 fellowship year",
-   "commitment": "PT (funding alongside PhD; hours ?)",
-   "location_mode": "remote/online (open to any region)",
+   "commitment": "PT alongside PhD (hours/week ?)",
+   "location_mode": "remote/online (any region)",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "https://www.effectivealtruism.org/courses/bootcamp",
@@ -52,11 +52,11 @@
    "url": "https://www.effectivealtruism.org/courses/bootcamp",
    "deadline": "Monday 11 January 2027",
    "deadline_iso": "2027-01-11",
-   "dates": "Jan 19-22, Jan 23-24 and 30-31, Feb 8-11, or Feb 13-14 and 20-21 (2027 cohorts)",
-   "commitment": "PT (5-8 hrs/day over 4 days)",
+   "dates": "Cohorts 19 Jan - 21 Feb 2027 (weekday or weekend)",
+   "commitment": "PT, 5-8 hrs/day over 4 days",
    "location_mode": "remote/online",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "https://foresight.org/engage/fellowship/",
