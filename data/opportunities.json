@@ -61,13 +61,13 @@
   {
    "key": "https://www.effectivealtruism.org/courses/bootcamp",
    "name": "CEA Career Bootcamp (AI safety)",
-   "what": "Free online programme to map your skills to AI safety roles, get advisor feedback and plan next steps. Four cohorts in January and February 2027.",
+   "what": "Free online programme to map your skills to AI safety roles, get feedback on a career plan, and hear from people who switched.",
    "kind": "other",
    "url": "https://www.effectivealtruism.org/courses/bootcamp",
-   "deadline": "Monday 11 January",
+   "deadline": "Monday 11 January 2027",
    "deadline_iso": "2027-01-11",
-   "dates": "Jan 19-22, Jan 23-24 and 30-31, Feb 8-11, or Feb 13-14 and 20-21 (choose one)",
-   "commitment": "FT for 4 days (5-8 hrs/day)",
+   "dates": "Cohorts: 19-22 Jan, 23-24 and 30-31 Jan, 8-11 Feb, 13-14 and 20-21 Feb 2027; pick one",
+   "commitment": "PT: 5-8 hours/day over 4 days",
    "location_mode": "remote/online",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-19"
