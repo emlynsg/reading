@@ -45,18 +45,32 @@
    "last_seen": "2026-12-18"
   },
   {
+   "key": "https://www.matsprogram.org/apply",
+   "name": "MATS Summer 2027",
+   "what": "12-week funded research fellowship in AI alignment, security and governance. Tracks include theory, empirical and policy & governance. Stipend $6,400/month plus compute.",
+   "kind": "fellowship",
+   "url": "https://www.matsprogram.org/apply",
+   "deadline": "January 10, 2027 AoE",
+   "deadline_iso": "2027-01-10",
+   "dates": "June 1 - August 20, 2027",
+   "commitment": "FT",
+   "location_mode": "in-person, Berkeley (USA) or London (UK)",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
    "key": "https://www.effectivealtruism.org/courses/bootcamp",
    "name": "CEA Career Bootcamp (AI safety)",
-   "what": "Four-day programme to map skills to AI-safety roles, get advisor feedback, and plan next steps.",
+   "what": "Free four-day bootcamp to map skills to AI safety roles and plan a career move.",
    "kind": "other",
    "url": "https://www.effectivealtruism.org/courses/bootcamp",
-   "deadline": "Monday 11 January",
+   "deadline": "Monday 11 January (2027)",
    "deadline_iso": "2027-01-11",
-   "dates": "Cohorts: 19-22 Jan, 23-24 and 30-31 Jan, 8-11 Feb, 13-14 and 20-21 Feb (2027)",
-   "commitment": "PT, 5-8 hrs/day over 4 days (free)",
+   "dates": "Cohorts in January and February 2027 (e.g. 19-22 Jan weekdays; 8-11 Feb weekdays)",
+   "commitment": "PT, 5-8 hrs/day for 4 days",
    "location_mode": "remote/online",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "https://forum.effectivealtruism.org/posts/ncFFWAQKGXqmsgCQP/want-to-see-where-your-skills-fit-in-ai-safety-applications",
