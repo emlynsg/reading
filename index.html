@@ -46,6 +46,10 @@
   ul.entry-links a { color: var(--accent); }
   ul.entry-links li::before { content: "\21B3\00A0"; color: var(--muted); }
   section.opps { margin-top: 2rem; }
+  section.extra { margin-top: 2rem; }
+  blockquote.take { margin: 1rem 0; padding-left: .9rem; border-left: 3px solid var(--line); }
+  blockquote.take p { margin: .2rem 0; }
+  blockquote.take a, section.extra .entry-title a { color: var(--accent); }
   .oppwrap { overflow-x: auto; }
   table { border-collapse: collapse; font: .82rem/1.45 system-ui, sans-serif; min-width: 100%; }
   th, td { text-align: left; border-bottom: 1px solid var(--line);
@@ -130,6 +134,34 @@
     if (opps.length) {
       parts.push(`<section class="opps"><h3>Opportunities</h3><div class="oppwrap">
         ${oppTable(opps)}</div></section>`);
+    }
+    const linkList = (ls) => (ls || []).map(l => {
+      const href = safeHref(l.url);
+      return href ? `<li><a href="${attr(href)}" rel="noopener">${esc(l.title || l.url)}</a></li>` : '';
+    }).join('');
+    const takes = doc.takes || [];
+    if (takes.length) {
+      parts.push(`<section class="extra"><h3>Quick takes</h3>${takes.map(t => {
+        const href = safeHref(t.url);
+        return `<blockquote class="take"><p>\u201C${esc(t.text)}\u201D</p>
+          <p class="entry-date">\u2014 ${esc(t.author)}${href ? ` \u00B7 <a href="${attr(href)}" rel="noopener">View post</a>` : ''}</p>
+          ${t.note ? `<p class="analysis">${esc(t.note)}</p>` : ''}</blockquote>`;
+      }).join('')}</section>`);
+    }
+    const checks = doc.check_ins || [];
+    if (checks.length) {
+      parts.push(`<section class="extra"><h3>Check in \u2014 30 days on</h3>${checks.map(c => {
+        const href = safeHref(c.url);
+        const title = href ? `<a href="${attr(href)}" rel="noopener">${esc(c.title)}</a>` : esc(c.title);
+        return `<article class="entry"><p class="entry-title">${title}</p>
+          <p class="entry-summary"><span class="analysis">What happened since:</span> ${esc(c.since)}</p>
+          <ul class="entry-links">${linkList(c.links)}</ul></article>`;
+      }).join('')}</section>`);
+    }
+    if (doc.vibes) {
+      parts.push(`<section class="extra"><h3>Claude\u2019s vibes</h3>
+        <p class="entry-date">Opinion, written by the AI that compiled this digest.</p>
+        <p class="entry-summary">${esc(doc.vibes)}</p></section>`);
     }
     return parts.join('\n');
   }
