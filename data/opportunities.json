@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "roundup_urls": [],
  "items": [
   {
@@ -47,30 +47,30 @@
   {
    "key": "https://www.matsprogram.org/apply",
    "name": "MATS Summer 2027",
-   "what": "Fully funded 12-week AI alignment, security and governance fellowship. Stipend $6,400/month plus compute budget. Extension of 6-12 months possible.",
+   "what": "Fully funded 12-week research fellowship in AI alignment, security and governance. Stipend $6,400/month and compute up to $16,000/month.",
    "kind": "fellowship",
    "url": "https://www.matsprogram.org/apply",
-   "deadline": "10 Jan 2027 AoE",
+   "deadline": "January 10, 2027 AoE",
    "deadline_iso": "2027-01-10",
-   "dates": "1 Jun - 20 Aug 2027",
+   "dates": "June 1 - August 20, 2027",
    "commitment": "FT",
-   "location_mode": "in-person, Berkeley CA or London UK",
+   "location_mode": "in-person (likely Berkeley, ?)",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "key": "https://www.effectivealtruism.org/courses/bootcamp",
    "name": "CEA Career Bootcamp (AI safety)",
-   "what": "Free four-day programme to map skills to AI safety roles, get feedback on a plan, and hear from career changers.",
+   "what": "Free four-day programme to map skills to AI-safety roles, with advisor feedback.",
    "kind": "other",
    "url": "https://www.effectivealtruism.org/courses/bootcamp",
-   "deadline": "Mon 11 Jan 2027",
+   "deadline": "Monday 11 January 2027",
    "deadline_iso": "2027-01-11",
-   "dates": "Cohorts 19-22 Jan, 23-31 Jan (weekends), 8-11 Feb, 13-21 Feb (weekends)",
-   "commitment": "PT, 5-8 hrs/day over 4 days",
+   "dates": "Cohorts Jan 19-22, Jan 23-31 (weekends), Feb 8-11, Feb 13-21 (weekends)",
+   "commitment": "PT-intensive: 5-8 hrs/day for 4 days",
    "location_mode": "remote/online",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "key": "https://forum.effectivealtruism.org/posts/ncFFWAQKGXqmsgCQP/want-to-see-where-your-skills-fit-in-ai-safety-applications",
