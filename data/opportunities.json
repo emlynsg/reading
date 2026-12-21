@@ -1,62 +1,20 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "roundup_urls": [],
  "items": [
   {
-   "key": "https://www.globalshieldpolicy.org/wp-content/uploads/2026/11/Job-Description-%E2%80%93-Australia-Deputy-Director-_-Senior-Associate.pdf",
-   "name": "Deputy Director / Senior Associate, Australia (Global Shield)",
-   "what": "Set and deliver an Australian policy advocacy agenda on AI risk; brief ministers and officials.",
-   "kind": "job",
-   "url": "https://www.globalshieldpolicy.org/wp-content/uploads/2026/11/Job-Description-%E2%80%93-Australia-Deputy-Director-_-Senior-Associate.pdf",
-   "deadline": "2026-12-20",
-   "deadline_iso": "2026-12-20",
-   "dates": "?",
-   "commitment": "FT",
-   "location_mode": "remote/online (Canberra, Australia)",
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-20"
-  },
-  {
-   "key": "https://m3fellowship.com/",
-   "name": "M3 Fellowship (AI Security Bootcamp)",
-   "what": "Three-month self-directed AI security project with peer support, funding and a demo day.",
-   "kind": "fellowship",
-   "url": "https://m3fellowship.com/",
-   "deadline": "2026-12-20",
-   "deadline_iso": "2026-12-20",
-   "dates": "Three months; start date ?",
-   "commitment": "PT, about 10 hrs/week",
-   "location_mode": "hybrid: one week in-person in London, UK; otherwise remote",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "key": "https://www.cooperativeai.com/phd-fellowship/2027",
-   "name": "Cooperative AI PhD Fellowship 2027",
-   "what": "Funding for current and future PhD students in cooperative AI: $7,000/yr conference and compute budget, $600/yr wellbeing budget, and network access.",
-   "kind": "fellowship",
-   "url": "https://www.cooperativeai.com/phd-fellowship/2027",
-   "deadline": "20 December 2026, 23:59 AoE",
-   "deadline_iso": "2026-12-20",
-   "dates": "2027 fellowship year",
-   "commitment": "PT alongside PhD (hours/week ?)",
-   "location_mode": "remote/online (any region)",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18"
-  },
-  {
    "key": "https://www.matsprogram.org/apply",
    "name": "MATS Summer 2027",
-   "what": "Fully funded 12-week AI alignment, security and governance fellowship with a $6,400/month stipend, compute budget, housing and travel. A 6-12 month extension is available.",
+   "what": "Fully funded 12-week fellowship in AI alignment, security and governance; $6,400/month stipend, compute budget, housing.",
    "kind": "fellowship",
    "url": "https://www.matsprogram.org/apply",
-   "deadline": "January 10, 2027 AoE",
+   "deadline": "10 January 2027 AoE",
    "deadline_iso": "2027-01-10",
-   "dates": "June 1 - August 20, 2027",
+   "dates": "1 June - 20 August 2027",
    "commitment": "FT",
-   "location_mode": "in-person, Berkeley (CA, US) or London (UK)",
+   "location_mode": "in-person, Berkeley CA or London UK (J-1 visa support for Berkeley)",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "key": "https://forum.effectivealtruism.org/posts/3iadSPJChY7rqtrTx/mats-summer-2027-apply-by-january-10th",
@@ -75,16 +33,16 @@
   {
    "key": "https://www.effectivealtruism.org/courses/bootcamp",
    "name": "CEA Career Bootcamp (AI safety)",
-   "what": "Free four-day programme for experienced professionals moving into AI safety work: skills mapping, peer and advisor feedback, next steps.",
+   "what": "Free four-day programme to map your skills to AI safety roles and get feedback on your plan.",
    "kind": "other",
    "url": "https://www.effectivealtruism.org/courses/bootcamp",
-   "deadline": "Monday 11 January (2027)",
+   "deadline": "Monday 11 January 2027",
    "deadline_iso": "2027-01-11",
-   "dates": "Cohorts: Jan 19-22, Jan 23-24 and 30-31, Feb 8-11, Feb 13-14 and 20-21",
-   "commitment": "PT, 5-8 hrs/day for 4 days",
+   "dates": "Cohorts: 19-22 Jan, 23-24 and 30-31 Jan, 8-11 Feb, or 13-14 and 20-21 Feb 2027",
+   "commitment": "PT: 5-8 hours/day over 4 days",
    "location_mode": "remote/online",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "key": "https://forum.effectivealtruism.org/posts/ncFFWAQKGXqmsgCQP/want-to-see-where-your-skills-fit-in-ai-safety-applications",
