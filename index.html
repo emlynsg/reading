@@ -45,7 +45,6 @@
                    font: .86rem/1.7 system-ui, sans-serif; }
   ul.entry-links a { color: var(--accent); }
   ul.entry-links li::before { content: "\21B3\00A0"; color: var(--muted); }
-  section.opps { margin-top: 2rem; }
   section.extra { margin-top: 2rem; }
   blockquote.take { margin: 1rem 0; padding-left: .9rem; border-left: 3px solid var(--line); }
   blockquote.take p { margin: .2rem 0; }
@@ -130,11 +129,6 @@
 
   function digestHtml(doc) {
     const parts = (doc.entries || []).map(entryHtml);
-    const opps = doc.opportunities || [];
-    if (opps.length) {
-      parts.push(`<section class="opps"><h3>Opportunities</h3><div class="oppwrap">
-        ${oppTable(opps)}</div></section>`);
-    }
     const linkList = (ls) => (ls || []).map(l => {
       const href = safeHref(l.url);
       return href ? `<li><a href="${attr(href)}" rel="noopener">${esc(l.title || l.url)}</a></li>` : '';
