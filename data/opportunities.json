@@ -5,13 +5,13 @@
   {
    "key": "https://www.matsprogram.org/apply",
    "name": "MATS Summer 2027",
-   "what": "Fully funded 12-week research fellowship in AI alignment, security and governance, with mentors from Anthropic, Apollo, UK AISI, Resolution and MIRI. $6,400/month stipend, compute budget, housing and meals.",
+   "what": "Fully funded 12-week research fellowship in AI alignment, security and governance, with Policy & Governance and Theory tracks. $6,400/month stipend plus compute, housing, meals and travel.",
    "kind": "fellowship",
    "url": "https://www.matsprogram.org/apply",
    "deadline": "January 10, 2027 AoE",
    "deadline_iso": "2027-01-10",
    "dates": "June 1 - August 20, 2027",
-   "commitment": "FT, 12 weeks",
+   "commitment": "FT",
    "location_mode": "in-person, Berkeley CA (US) or London (UK)",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-23"
