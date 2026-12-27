@@ -3,6 +3,20 @@
  "roundup_urls": [],
  "items": [
   {
+   "key": "https://tally.so/r/Vp8P5J",
+   "name": "Campaign for AI Protections and Safeguards (CAPS): California AI safety bills",
+   "what": "Grassroots organising for AB 1 and SB 27, as a Regional Organizer ($40/hr) or volunteer.",
+   "kind": "other",
+   "url": "https://tally.so/r/Vp8P5J",
+   "deadline": "1 January 2027, 11:59pm PT",
+   "deadline_iso": "2027-01-01",
+   "dates": "Training 4-5 Jan 2027; organising to at least end of January",
+   "commitment": "PT/FT, 20-40 hrs/week",
+   "location_mode": "hybrid: California priority; remote possible with travel; in-person training",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  {
    "key": "https://www.matsprogram.org/apply",
    "name": "MATS Summer 2027",
    "what": "Fully funded 12-week AI alignment, security and governance fellowship with mentors from Anthropic, Apollo, UK AISI, Resolution and MIRI. Policy & Governance track covers technical tools for enforceable governance. Berkeley fellows get J-1 support; London needs UK work rights.",
